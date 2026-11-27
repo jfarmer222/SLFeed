@@ -137,7 +137,7 @@ Prepared 2026-11-27. Method: 5 parallel researchers (Bob's, Mattress Firm, Ashle
 - Source: [Retail Dive](https://www.retaildive.com/news/retail-home-sector-rough-2026-outlook-weak-get-weaker/813862/) (2026-03-10)
 
 **M17. Northwest Arkansas footprint (third-party and store pages, not authoritative).**
-- Ashley has a 38,000 sq ft Ashley Luxe store at 4323 S Pleasant Crossing Blvd in Rogers, and a card-spend tracker shows 2 Arkansas Ashley locations. DSG bought the Rogers store in 2016, so it is probably corporate-owned today (inference).
+- Ashley has a 38,000 sq ft Ashley Luxe store at 4323 S Pleasant Crossing Blvd in Rogers, and a card-spend tracker shows 2 Arkansas Ashley locations. DSG bought the Rogers store in 2016, but BBB now lists Mathis Bros as the operator; see N18. Ownership is unresolved.
 - Mattress Firm lists 12 Arkansas stores on a third-party tracker, four of them in NWA (Rogers x2, Fayetteville x2). Its own Arkansas page shows 14.
 - Source: [Ashley Rogers store page](https://stores.ashleyfurniture.com/store/us/arkansas/rogers/4323-s-pleasant-crossing-blvd/) (retrieved 2026-11-27, undated)
 - Source: [storelocators.com](https://www.storelocators.com/store-lists/mattress_firm/arkansas) (2026-11-26)
@@ -162,7 +162,7 @@ Seven findings, all on Mattress Firm, were dropped because the skeptic did not o
 
 ## Gaps and open questions
 
-- **Northwest Arkansas:** no authoritative local data on store counts, openings or closings. I found no Bob's store or plan in Arkansas, Oklahoma, Texas or Kansas City. The nearest confirmed Bob's stores are in the St. Louis area. Confirming this needs the Bob's store locator, the 10-K store list and local real-estate sources.
+- **Northwest Arkansas:** addressed in the addendum below.
 - **Mattress Firm in NWA:** Arkansas store counts differ by source (12 vs 14), and closures are unchecked.
 - **Slumberland and Mathis Home:** no Slumberland financials. Mathis Home (Arkansas stores, 39 stores, $415M, -1.0%) appears in HNN but was not examined.
 - **Not researched:** Rooms To Go, Raymour & Flanigan, Levin, Ethan Allen and Conn's/Big Lots assortment trends, and any Slumberland franchise vs corporate performance split.
@@ -171,3 +171,139 @@ Seven findings, all on Mattress Firm, were dropped because the skeptic did not o
 - **Bob's:** payback and per-store economics beyond management claims, and the 10-Q and 10-K were not read.
 - **Tariffs:** whether the 1 Jan 2027 step-up will proceed, and the status of Ashley's IEEPA refund claim.
 - **Mattress Firm franchisee:** a Chapter 11 of the franchisee D&A Mattress (Texas/New Mexico, 3 Nov 2026) surfaced only as a search snippet and was not opened.
+
+---
+
+# Addendum: Northwest Arkansas (NWA) pass
+
+Prepared 2026-11-27. The method is the same as above, with 4 researchers: chains, local and regional retailers, real estate, and demand. 55 findings were researched; 53 survived and 2 were dropped. Store-locator findings are dated by retrieval date (2026-11-27) because the pages are undated.
+
+## NWA bottom line
+
+1. **One Oklahoma operator holds most of the national-brand furniture in NWA.** Mathis Brothers (Oklahoma City) appears to run the Rogers Ashley, the La-Z-Boy in Springdale, and Mathis Sleep. It also bought land for a 500,000 SF hub in Rogers in 2022, which has not been confirmed as built.
+2. **Bob's and Slumberland are absent.** Bob's has no store in Arkansas, Oklahoma or Texas, and nothing has been announced. Slumberland's nearest stores are in Springfield, MO, and it closed its Joplin store in 2023.
+3. **The other chains are thin.** NWA has one Ashley (Rogers), one Havertys (Rogers), one Hank's (Rogers) and four Mattress Firm stores (2 in Rogers, 2 in Fayetteville). Fayetteville, Springdale and Bentonville have no Ashley store.
+4. **Demand is unusually strong.** The metro is the No. 9 fastest-growing in the US. About 70% of Benton County's growth is people moving in from elsewhere in the US. 36% of home sales are new builds. Median income is at the US level.
+5. **The constraint is real estate, not demand.** Retail vacancy is low (3.9% to 6.0% depending on the source), so a new entrant would struggle to find a big box.
+
+## Findings ranked by confidence
+
+### HIGH
+
+**N1. Bob's has no store in Arkansas or Oklahoma.** Its store directory lists 29 states, including Missouri, Kansas and Tennessee, but not Arkansas, Oklahoma or Texas. In Missouri it has stores only in Independence, Manchester, Saint Ann, St. Louis and St. Peters. Its 2026 openings come no closer than St. Louis and Nashville, and I found no announced or rumored Arkansas entry.
+- Source: [mybobs.com/stores](https://www.mybobs.com/stores) (retrieved 2026-11-27)
+- Source: [Furniture Today](https://www.furnituretoday.com/furniture-retailer/how-many-bobs-on-target-for-232-stores-by-years-end/) (2026-07-22)
+
+**N2. Ashley has 8 Arkansas stores, and only two are in or near NWA.** They are Rogers (4323 S Pleasant Crossing Blvd, a 38,000 sq ft Ashley Luxe) and Fort Smith (7800 Rogers Ave). There is none in Fayetteville, Springdale, Bentonville, Lowell, Bella Vista or Siloam Springs, and no outlet or clearance center was found.
+- Source: [Ashley locator](https://stores.ashleyfurniture.com/store/us/arkansas/) (retrieved 2026-11-27)
+
+**N3. Mathis Home's own locator lists five Arkansas sites.**
+- Ashley in Rogers.
+- Mathis Sleep and La-Z-Boy at 5320 W Sunset Ave #196, Springdale.
+- Mathis Sleep and La-Z-Boy at 7800 Rogers Ave, Fort Smith.
+- It has no full-line Mathis Home showroom in Arkansas.
+- HNN estimates Mathis Home's 2025 sales at $415M (-1.0%) across 39 stores, 19 of them Mathis Sleep.
+- Source: [Mathis Home locator](https://www.mathishome.com/mathis-home/stores.html) (retrieved 2026-11-27)
+- Source: [Home News Now](https://homenewsnow.com/blog/2026/06/14/home-news-now-125-furniture-bedding-retailers-2025-nos-26-50/) (2026-06-15)
+- Source: [Furniture Today](https://www.furnituretoday.com/bedding-conference/retail-giant-of-bedding-mathis-home/) (2026-05-12)
+
+**N4. Mattress Firm has 13 Arkansas stores, four of them in NWA.**
+- Rogers: 4306 W Walnut St, and 2600 W Pleasant Crossing Dr Ste 10.
+- Fayetteville: 744 E Joyce Blvd (a SuperCenter plus the Northern Arkansas Warehouse), and 2630 W MLK Blvd.
+- There is none in Bentonville, Springdale, Lowell, Bella Vista or Siloam Springs.
+- Source: [Mattress Firm AR locator](https://www.mattressfirm.com/en-us/stores/ar/) (retrieved 2026-11-27)
+
+**N5. Slumberland's nearest stores are in Springfield, MO.** They are at 1831 E Independence St and 3890 W Washita St (the new Mattress Plus concept, opened April 2026). Slumberland has no Arkansas or Oklahoma stores. Its Joplin store (1329 S Range Line Rd) liquidated in late 2023 after losing its lease, and Ollie's took the space.
+- Source: [Slumberland Springfield](https://stores.slumberland.com/mo/springfield) (retrieved 2026-11-27)
+- Source: [Joplin Globe via Yahoo](https://finance.yahoo.com/news/wally-kennedy-slumberland-liquidating-discount-223600375.html) (2023-11-03)
+
+**N6. Havertys has one NWA store, at 2203 Promenade Blvd, Rogers.** Its only other Arkansas store is in Little Rock.
+- Source: [Havertys AR locator](https://www.havertys.com/store-locations/all-store-locations/arkansas) (retrieved 2026-11-27)
+
+**N7. Hank's Fine Furniture, family-owned and based in Little Rock, has 16 stores.** Ten are in Arkansas, including Rogers (4308 Pleasant Crossing, its only NWA store) and Fort Smith. Hank Browne died in 2022, and his daughter Mary Browne Allen is now owner and CEO. That is a family succession, not a sale.
+- Source: [Hank's locator](https://www.hanksfurniture.com/allshops) (retrieved 2026-11-27)
+- Source: [Arkansas Children's release](https://www.archildrens.org/news/releases/2025/hanks-fine-furniture-donates-to-arkansas-childrens-expansion) (2025-09-17)
+
+**N8. FFO Home is gone.** FFO was bought in 2020 by the company that became American Freight, which closed all 328 stores in its Chapter 11 by the end of 2024. Those closures included 9 Arkansas stores and the Joplin store. A live store page for American Freight Fort Smith (8819 Rogers Ave) shows normal hours, but that does not prove the store is operating.
+- Source: [KOAM](https://www.koamnewsnow.com/news/joplin-news-first/longtime-joplin-furniture-retailer-to-close/article_4379e1d4-9de9-11ef-872d-0b8f2b150456.html) (2024-11-08)
+
+**N9. Sam's Furniture, based in Springdale, opened an 80,000 SF store at 5650 Phoenix Ave, Fort Smith, in 2026.** The building permit was $10.5M, issued June 2025. Hank's also opened a new, larger Fort Smith showroom in Feb 2026. Fort Smith appears to be gaining furniture capacity, which is our inference.
+- Source: [Talk Business](https://talkbusiness.net/2026/01/commercial-work-drives-fort-smith-building-permits-higher-in-2025/) (2026-01-21)
+
+**N10. The nearest IKEA is now in Tulsa.** It opened at Tulsa Hills on 23 Oct 2026, about two hours from NWA.
+- Source: [KJRH](https://www.kjrh.com/news/local-news/ikea-opens-first-oklahoma-location-in-tulsa-hills) (2026-10-23)
+
+**N11. At Home Rogers (3551 S 27th St) survived the 2025 Chapter 11 and is listed as open.**
+- Source: [At Home restructuring page](https://www.athome.com/official-restructuring-update.html) (retrieved 2026-11-27)
+
+**N12. Population growth is strong.** The NWA metro added 14,744 residents from July 2024 to July 2025, about 40 a day. It ranked No. 9 nationally for percentage growth and is up 41% since 2010. In Benton County, 7,335 of 10,553 new residents (about 70%) moved in from elsewhere in the US. That was the highest domestic in-migration of 2021-2025. People moving in typically furnish a whole home.
+- Source: [NWA Council](https://nwacouncil.org/2026/03/27/northwest-arkansas-remains-among-nations-fastest-growing-regions/) (2026-03-27)
+- Source: [Census county estimates CSV](https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv) (2026-03-26)
+
+**N13. The housing market is moving, unlike the national picture.** NWA had 5,241 home sales in 1H 2026 (+3.8%), and 35.7% of them were new builds, the third-highest count in Skyline history. Nationally, existing-home sales are at their lowest since 2010.
+- Permits were flat at 2,692, shifting toward Fayetteville, Springdale, Lowell and Rogers.
+- Prices are mixed: Benton County averaged $465,888 (-1.2%) and Washington County $423,750 (+1.5%). The UA Walton economic research director called it a buyer's market.
+- Source: [Skyline 1H 2026 highlights (PDF)](https://talkbusiness.net/wp-content/uploads/2026/08/1H2026ResidentialHighlights.pdf) (2026-08-21)
+- Source: [Talk Business](https://talkbusiness.net/2026/08/skyline-report-northwest-arkansas-a-buyers-market-amid-mixed-home-prices/) (2026-08-21)
+
+**N14. A wave of new apartments arrived.** 3,202 units opened over 12 months, and multifamily vacancy rose to 7.3% from 3.7%. Another 25 projects worth $827M were permitted in 1H 2026. That means a steady flow of new renter households, a segment that tends to buy at value price points.
+- Source: [Axios NWA](https://www.axios.com/local/nw-arkansas/2026/08/21/report-real-estate-inventory-stabilizes-pricing) (2026-08-21)
+
+**N15. Incomes are at the US level, and the nearby trade areas are lower.** Median household income is $81,208 for the NWA metro against $81,604 for the US. It is $67,219 in Springfield, $62,796 in Joplin and $60,327 in Fort Smith. NWA can support mid-tier prices, while Fort Smith and Joplin skew toward value.
+- Source: ACS 2024 1-year, table B19013 ([Census API](https://api.census.gov/data/2024/acs/acs1?get=group(B19013)&ucgid=pseudo(0100000US$3100000)); 2025 release)
+
+**N16. Nationally, furniture lags overall retail.** October 2026 furniture-store sales were +2.5% y/y, against +6.8% for all retail. Year-to-date they are -0.8%.
+- Source: [Census MARTS](https://www.census.gov/retail/marts/www/marts_current.pdf) (2026-11-17)
+
+**N17. Retail vacancy is low.** Cushman & Wakefield | Sage Partners put NWA retail vacancy at 3.9% in Q3 2026, with asking rents of $20.69/SF. The Arvest Skyline report uses a different method and measured 6.0% for 1H 2026. Either way, big-box space for a new entrant is scarce.
+- Source: [Sage Partners Q3 2026](https://www.sagepartners.com/nwa-2026-q3-market-summary-2/) (2026-10)
+- Source: [Talk Business](https://talkbusiness.net/2026/08/skyline-report-northwest-arkansas-a-buyers-market-amid-mixed-home-prices/) (2026-08-21)
+
+### MEDIUM
+
+**N18. Mathis Bros appears to operate the Rogers Ashley, and probably the Fort Smith Ashley.** BBB lists the Rogers Ashley entity as "Mathis Bros Oklahoma City, LLC DBA Ashley Furniture Homestore." It shows the same entity for Fort Smith, with new ownership dated 1 Oct 2010. BBB data is self-reported. Mathis's own locator lists the Rogers Ashley but not the Fort Smith one.
+- Source: [BBB Rogers](https://www.bbb.org/us/ar/rogers/profile/furniture-stores/ashley-furniture-homestore-0935-90276098) (retrieved 2026-11-27)
+- Source: [BBB Fort Smith](https://www.bbb.org/us/ar/fort-smith/profile/furniture-stores/ashley-furniture-homestore-0935-12000341) (retrieved 2026-11-27)
+
+**N19. Mathis's planned Rogers hub is unconfirmed.** In March 2022 Mathis Brothers paid $9.5M for 53.3 acres east of I-49 in Rogers. It announced a roughly $50M, 500,000 SF retail and warehouse hub due by Q1 2024. A May 2023 post said construction was "set to begin soon." I found no source confirming it was completed. Treat it as delayed or unbuilt. Its status is the biggest open question about the future of NWA furniture supply.
+- Source: [Talk Business](https://talkbusiness.net/2022/03/real-deals-mathis-brothers-plans-500000-sf-furniture-hub-in-rogers/) (2022-03-01)
+
+**N20. The Pleasant Crossing corridor in Rogers is the furniture cluster.** Ashley (50,000 SF pad), Hank's (4308), Mattress Firm (2600 W Pleasant Crossing Dr) and Burlington are there, and Havertys is nearby at the Promenade.
+- Source: [Sitton Group](https://www.sittongroup.com/Pleasant-Crossing-Phase-1) (retrieved 2026-11-27)
+
+**N21. Big Lots' Fayetteville store was on the first closure list (Sept 2024).** Later rounds appear to have included Rogers, and a Springdale store is listed as closed on Yelp. The Arkansas stores closed rather than reopening under new ownership.
+- Source: [The Hill/Nexstar](https://thehill.com/homenews/nexstar_media_wire/4869586-big-lots-bankruptcy-the-roughly-300-stores-already-set-to-close-in-the-us/) (2024-09-09)
+
+**N22. Local value retailers fill the bottom of the market.** Arkansas Furniture Mart (1500 W Shady Grove Rd, Springdale) sells discount furniture with Acima lease-to-own. Sofa City, a locally owned in-stock value chain, operates in Fort Smith, Joplin (in the former FFO building), Springfield and Harrison, but not in Benton or Washington County.
+- Source: [arkansasfurnituremart.com](https://arkansasfurnituremart.com/) (retrieved 2026-11-27)
+- Source: [Sofa City Joplin](https://www.sofacityusa.com/joplin-mo) (retrieved 2026-11-27)
+
+**N23. The Walmart relocation boost is over.** All NWA corporate staff finished moving into the new Bentonville campus in January 2026. In May 2026 Walmart announced about 1,000 corporate layoffs or relocations, its third straight year of May cuts. The one-time inflow from relocations is behind the market.
+- Source: [Axios NWA](https://www.axios.com/local/nw-arkansas/2026/05/13/walmart-lay-off-relocate-employees) (2026-05-13)
+
+**N24. Local sales tax is flat.** City sales tax in the four largest NWA cities was +0.94% for January-October 2026: Rogers +4.2%, Fayetteville +1.5%, Bentonville +0.6%, Springdale -3.3%. These figures are net of rebates, which rose 8.6%, while statewide sales tax was up about 7.9%. So underlying spending may be stronger than the city numbers suggest.
+- Source: [Talk Business](https://talkbusiness.net/2026/10/northwest-arkansas-sales-tax-revenue-mostly-flat-in-october-report/) (2026-10-28)
+
+**N25. Fort Smith housing.** The Fort Smith metro had 2,278 home sales for January-August 2026 (+4.1%) after 2025 fell 8.2%. The average price is $254,610, about 40-45% below NWA. The 30-year mortgage rate was cited at 7.4%, secondhand from Freddie Mac.
+- Source: [Talk Business](https://talkbusiness.net/2026/10/homes-sales-in-the-fort-smith-metro-up-4-1-through-august/) (2026-10-22)
+
+**N26. La-Z-Boy's NWA store is in Springdale.** It is at 5320 W Sunset Ave Ste 196 and is listed by Mathis Home, sharing the address with Mathis Sleep.
+- Mathis's locator and Yelp/Facebook listings confirm the store exists.
+- The skeptic dropped this finding, but only because it treated the claim that Mathis operates the store as unsupported. N3 supports that claim.
+- Source: [Mathis Home locator](https://www.mathishome.com/mathis-home/stores.html) (retrieved 2026-11-27)
+
+### Dropped
+
+Two findings were dropped:
+- **La-Z-Boy Springdale operator:** the claim was sourced to a third-party directory. It is superseded by N3 and N26.
+- **"Flying Hog" discount store in a former Springdale furniture warehouse:** it is not a furniture competitor.
+
+## NWA gaps
+
+- **Mathis Rogers hub:** whether it was built, scaled back or cancelled. The fastest check is Rogers planning and permit records.
+- **Sam's Furniture:** its NWA store count and sales were not researched, even though it is a Springdale-based chain expanding into Fort Smith.
+- **Unchecked chains:** Rooms To Go, Living Spaces and Nebraska Furniture Mart nearest stores were not checked on their own locators. La-Z-Boy's own locator returned a 404.
+- **Backfills:** who took the former Fayetteville Bed Bath & Beyond, Big Lots (Fayetteville, Rogers, Springdale) and Conn's/Badcock boxes is unconfirmed.
+- **Simmons Furniture (Fayetteville):** no current presence was found, so whether it still operates is unconfirmed.
+- **Local furniture sales:** no NWA-specific furniture sales data exists in public sources. The Census state-level series was not opened for Arkansas.
+- **Washington County migration:** the Washington County migration breakdown was not pulled; only Benton County was.
